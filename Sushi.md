@@ -21,7 +21,7 @@ Sushi is available from Maven Central. To use it in a Maven project, add this de
     <dependency>
       <groupId>net.sf.beezle.sushi</groupId>
       <artifactId>sushi</artifactId>
-      <version>2.7.0</version>
+      <version>3.0.0</version>
     </dependency>
 
 Optional Dependencies
