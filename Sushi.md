@@ -4,7 +4,7 @@ Note that Sushi releases are not necessarily backward compatible. In particular,
 
 
 * [Maven Site](http://beezle.sf.net/sushi/site)
-* SushiTests
+* [Tests](https://github.com/mlhartme/sushi/wiki/Tests)
 
 Prerequisites
 -------------
