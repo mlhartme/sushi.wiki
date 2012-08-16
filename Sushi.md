@@ -2,8 +2,7 @@ Sushi is a collection of general purpose Code like Apache Commons. A good part o
 
 Note that Sushi releases are not necessarily backward compatible. In particular, if i find a better - but incompatible - api for a given task, I'll change the api. Because I don't want to keep old apis just for compatiblity and I don't want to have multiple alternative api's if I have a clear preference.
 
-
-* [Maven Site](http://beezle.sf.net/sushi/site)
+* [Maven Site](http://mlhartme.github.com/sushi/)
 * [Tests](https://github.com/mlhartme/sushi/wiki/Tests)
 
 Prerequisites
