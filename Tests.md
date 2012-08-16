@@ -1,0 +1,52 @@
+`mvn clean test`only runs a subset of the available tests.
+Some of the test need special setup. To run them, adjust `test.properties` and run `mvn test -Dfull`
+
+Webdav Setup 
+============
+
+Ubuntu 10.10
+------------
+
+* `sudo apt-get install apache2`
+* `sudo a2enmod dav`
+* `sudo a2enmod dav_fs`
+* `sudo mkdir /var/www/webdav`
+* `sudo chown www-data:www-data /var/www/webdav`
+* `sudoedit /etc/apache2/mods-available/dav_fs.conf`
+>     DAVLockDB ${APACHE_LOCK_DIR}/DAVLock
+>     <Directory "/var/www/webdav">
+>       Dav On
+>       Options +Indexes
+>     </Directory>
+>     Alias /webdav /var/www/webdav
+
+* ensure the lock file exists:
+  * `sudo touch /var/lock/apache2/DAVLock`
+  * `sudo chown www-data:www-data /var/lock/apache2/DAVLock`
+* `sudo /etc/init.d/apache2 reload`
+* point your browser to `http://localhost/webdav` to verify
+
+Snow Leopard
+------------
+
+* Systemeinstellungen/Sharing/Webfreigabe starten
+* httpd.conf
+  * LoadModule dav_module muß einkommentiert sein
+  * LoadModule dav_fs muß drin sein
+  * Include /private/etc/apache2/extra/httpd-dav.conf
+
+* In /etc/apache2/extra/httpd-dav.conf add
+>     Alias /webdav "/Library/WebServer/WebDAV"
+>     <Directory "/Library/WebServer/WebDAV">
+>        Dav On
+>        Options +Indexes
+>        Order Allow,Deny   
+>        Allow from all
+>     </Directory>
+
+* `sudo mkdir -p /usr/var` for lock file
+* `sudo mkdir -p /Library/WebServer/WebDAV` for data
+* `sudo chown -R www:www /Library/WebServer/WebDAV`
+* `sudo chown -R www:www /usr/var` 
+* `sudo apachectl graceful`
+* point your browser to `http://localhost/webdav`. If you get 'permission denied', you forgot Options +Indexes
