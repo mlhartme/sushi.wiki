@@ -31,14 +31,16 @@ Ubuntu 10.10
 * `sudo /etc/init.d/apache2 reload`
 * point your browser to `http://localhost/webdav` to verify
 
-Snow Leopard
-------------
+Mac OS
+------
 
-* Systemeinstellungen/Sharing/Webfreigabe starten
-* httpd.conf
-  * LoadModule dav_module muß einkommentiert sein
-  * LoadModule dav_fs muß drin sein
-  * Include /private/etc/apache2/extra/httpd-dav.conf
+* sudo apachectl start
+* /etc/apache2/httpd.conf: 
+  * make sure the following lines are present
+    * LoadModule dav_module
+    * LoadModule dav_fs_module
+  * add
+    * Include /private/etc/apache2/extra/httpd-dav.conf
 
 * In /etc/apache2/extra/httpd-dav.conf add
 >     Alias /webdav "/Library/WebServer/WebDAV"
