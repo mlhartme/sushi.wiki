@@ -50,8 +50,8 @@ Mac OS
 >     </Directory>
 
 * `sudo mkdir -p /usr/var` for lock file
+* `sudo chown -R www:www /usr/var` 
 * `sudo mkdir -p /Library/WebServer/WebDAV` for data
 * `sudo chown -R www:www /Library/WebServer/WebDAV`
-* `sudo chown -R www:www /usr/var` 
 * `sudo apachectl graceful`
 * point your browser to `http://localhost/webdav`. If you get 'permission denied', you forgot Options +Indexes
