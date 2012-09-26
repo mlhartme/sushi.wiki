@@ -1,6 +1,11 @@
 `mvn clean test`only runs a subset of the available tests.
 Some of the test need special setup. To run them, adjust `test.properties` and run `mvn test -Dfull`
 
+Ssh Setup
+=========
+
+Make sure to can ssh to the host specified in test.properties, authenticating with your public key, not a password. If the key is protected with a passphrase, store this passphrase in ~/.ssh/passphrase to make if available to SshNodes. 
+
 Webdav Setup 
 ============
 
