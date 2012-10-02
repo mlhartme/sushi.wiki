@@ -18,9 +18,9 @@ Usage
 Sushi is available from Maven Central. To use it in a Maven project, add this dependency:
 
     <dependency>
-      <groupId>net.sf.beezle.sushi</groupId>
+      <groupId>net.oneandone</groupId>
       <artifactId>sushi</artifactId>
-      <version>3.0.0</version>
+      <version>2.8.0</version>
     </dependency>
 
 Optional Dependencies
@@ -41,7 +41,7 @@ For WebdavNodes:
     <dependency>
       <groupId>org.apache.httpcomponents</groupId>
       <artifactId>httpcore</artifactId>
-      <version>4.0.1</version>
+      <version>4.2.2</version>
     </dependency>
 
 For SvnNodes:
