@@ -49,5 +49,5 @@ For SvnNodes:
     <dependency>
       <groupId>org.tmatesoft.svnkit</groupId>
       <artifactId>svnkit</artifactId>
-      <version>1.7.4-v1</version>
+      <version>1.7.5-v1</version>
     </dependency>
