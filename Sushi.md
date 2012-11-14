@@ -20,7 +20,7 @@ Sushi is available from Maven Central. To use it in a Maven project, add this de
     <dependency>
       <groupId>net.oneandone</groupId>
       <artifactId>sushi</artifactId>
-      <version>2.8.0</version>
+      <version>2.8.2</version>
     </dependency>
 
 Optional Dependencies
@@ -49,5 +49,5 @@ For SvnNodes:
     <dependency>
       <groupId>org.tmatesoft.svnkit</groupId>
       <artifactId>svnkit</artifactId>
-      <version>1.7.5-v1</version>
+      <version>1.7.6</version>
     </dependency>
