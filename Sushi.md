@@ -1,4 +1,12 @@
-Sushi is a collection of general purpose Code like Apache Commons. A good part of it is for scripting tasks like copying file or set sets where others would prefer scripting languages or Ant. Another part is a file system abstraction with ssh, svn and webdav support. In general, I add code here if it does not fit into a more specific library.
+Sushi is a scripting library for Java. It provides a simple API for
+
+* file system operations
+* ssh-, webdav, and svn filesystems
+* process launching
+* command line parsing
+* ...
+
+Rationale: I prefer to do my scripting stuff in Java, not with a scripting languages and not with a special-purpose-language like Ant. Sushi enables me to do so: it provides similar functionality like Ant or Apache Commons - but packaged in an API that makes my "scripts" almost as readable and concise as other approaches. 
 
 Note that Sushi releases are not necessarily backward compatible. In particular, if i find a better - but incompatible - api for a given task, I'll change the api. Because I don't want to keep old apis just for compatiblity and I don't want to have multiple alternative api's if I have a clear preference.
 
