@@ -9,8 +9,8 @@ Make sure to can ssh to the host specified in test.properties, authenticating wi
 Webdav Setup 
 ============
 
-Ubuntu 10.10
-------------
+Ubuntu 10.10 or later
+---------------------
 
 * `sudo apt-get install apache2`
 * `sudo a2enmod dav`
@@ -29,7 +29,7 @@ Ubuntu 10.10
   * `sudo touch /var/lock/apache2/DAVLock`
   * `sudo chown www-data:www-data /var/lock/apache2/DAVLock`
 * `sudo /etc/init.d/apache2 reload`
-* point your browser to `http://localhost/webdav` to verify
+* point your browser to `http://localhost/webdav` to verify. You should get an empty directory listing
 
 Mac OS
 ------
