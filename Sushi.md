@@ -20,7 +20,7 @@ Sushi is available from Maven Central. To use it in a Maven project, add this de
     <dependency>
       <groupId>net.oneandone</groupId>
       <artifactId>sushi</artifactId>
-      <version>2.8.2</version>
+      <version>2.8.4</version>
     </dependency>
 
 Optional Dependencies
@@ -33,7 +33,7 @@ For SshNodes:
       <dependency>
         <groupId>com.jcraft</groupId>
         <artifactId>jsch</artifactId>
-        <version>0.1.48</version>
+        <version>0.1.49</version>
       </dependency>
 
 For WebdavNodes:
