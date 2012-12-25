@@ -37,7 +37,7 @@ Optional Dependencies
 
 Sushi itself has several transitive dependencies that are marked optional because not everybody needs them. You have to add them to your project if you want to use the respective sushi feature:
 
-For SshNodes:
+For SshNodes (e.g. world.node("ssh//user@host/my/path")):
 
       <dependency>
         <groupId>com.jcraft</groupId>
@@ -53,7 +53,7 @@ For WebdavNodes:
       <version>4.2.2</version>
     </dependency>
 
-For SvnNodes:
+For SvnNodes (e.g. world.node("svn:https//host/my/path")):
 
     <dependency>
       <groupId>org.tmatesoft.svnkit</groupId>
