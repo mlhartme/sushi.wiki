@@ -2,6 +2,7 @@ Sushi is a scripting library for Java. It provides a simple API for
 
 * [file system operations](https://github.com/mlhartme/sushi/blob/master/src/test/java/net/oneandone/sushi/FsSample.java)
 * ssh-, webdav, and svn filesystems
+* [property files] (https://github.com/mlhartme/sushi/blob/master/src/test/java/net/oneandone/sushi/PropertiesSample.java)
 * process launching
 * [command line parsing](https://github.com/mlhartme/sushi/blob/master/src/test/java/net/oneandone/sushi/CliSample.java)
 * Diff
