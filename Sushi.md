@@ -46,6 +46,31 @@ For SshNodes (e.g. world.node("ssh//user@host/my/path")):
         <version>0.1.49</version>
       </dependency>
 
+Additionally, you can add
+
+    <dependency>
+      <groupId>com.jcraft</groupId>
+      <artifactId>jsch.agentproxy.core</artifactId>
+      <version>0.0.5</version>
+    </dependency>
+    <dependency>
+      <groupId>com.jcraft</groupId>
+      <artifactId>jsch.agentproxy.jsch</artifactId>
+      <version>0.0.5</version>
+    </dependency>
+    <dependency>
+      <groupId>com.jcraft</groupId>
+      <artifactId>jsch.agentproxy.sshagent</artifactId>
+      <version>0.0.5</version>
+    </dependency>
+    <dependency>
+      <groupId>com.jcraft</groupId>
+      <artifactId>jsch.agentproxy.usocket-jna</artifactId>
+      <version>0.0.5</version>
+    </dependency>
+
+to make passphrases stored in ssh agent available to Sushi.
+
 For WebdavNodes:
 
     <dependency>
