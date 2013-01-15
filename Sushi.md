@@ -30,7 +30,7 @@ Sushi is available from Maven Central. To use it in a Maven project, add this de
     <dependency>
       <groupId>net.oneandone</groupId>
       <artifactId>sushi</artifactId>
-      <version>2.8.4</version>
+      <version>2.8.5</version>
     </dependency>
 
 Optional Dependencies
