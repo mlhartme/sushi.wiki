@@ -12,6 +12,8 @@ Webdav Setup
 Ubuntu 10.10 or later
 ---------------------
 
+(see also: http://how-to.linuxcareer.com/webdav-server-setup-on-ubuntu-linux)
+
 * `sudo apt-get install apache2`
 * `sudo a2enmod dav`
 * `sudo a2enmod dav_fs`
