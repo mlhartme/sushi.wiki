@@ -43,7 +43,7 @@ For SshNodes (e.g. world.node("ssh//user@host/my/path")):
       <dependency>
         <groupId>com.jcraft</groupId>
         <artifactId>jsch</artifactId>
-        <version>0.1.49</version>
+        <version>0.1.50</version>
       </dependency>
 
 Additionally, you can add
@@ -51,22 +51,22 @@ Additionally, you can add
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.core</artifactId>
-      <version>0.0.5</version>
+      <version>0.0.6</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.jsch</artifactId>
-      <version>0.0.5</version>
+      <version>0.0.6</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.sshagent</artifactId>
-      <version>0.0.5</version>
+      <version>0.0.6</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.usocket-jna</artifactId>
-      <version>0.0.5</version>
+      <version>0.0.6</version>
     </dependency>
 
 to make passphrases stored in ssh agent available to Sushi.
@@ -84,5 +84,5 @@ For SvnNodes (e.g. world.node("svn:https//host/my/path")):
     <dependency>
       <groupId>org.tmatesoft.svnkit</groupId>
       <artifactId>svnkit</artifactId>
-      <version>1.7.6</version>
+      <version>1.7.10</version>
     </dependency>
