@@ -30,7 +30,7 @@ Sushi is available from Maven Central. To use it in a Maven project, add this de
     <dependency>
       <groupId>net.oneandone</groupId>
       <artifactId>sushi</artifactId>
-      <version>2.8.10</version>
+      <version>2.8.15</version>
     </dependency>
 
 Optional Dependencies
@@ -43,7 +43,7 @@ For SshNodes (e.g. world.node("ssh//user@host/my/path")):
       <dependency>
         <groupId>com.jcraft</groupId>
         <artifactId>jsch</artifactId>
-        <version>0.1.50</version>
+        <version>0.1.51</version>
       </dependency>
 
 Additionally, you can add
@@ -51,22 +51,22 @@ Additionally, you can add
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.core</artifactId>
-      <version>0.0.6</version>
+      <version>0.0.7</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.jsch</artifactId>
-      <version>0.0.6</version>
+      <version>0.0.7</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.sshagent</artifactId>
-      <version>0.0.6</version>
+      <version>0.0.7</version>
     </dependency>
     <dependency>
       <groupId>com.jcraft</groupId>
       <artifactId>jsch.agentproxy.usocket-jna</artifactId>
-      <version>0.0.6</version>
+      <version>0.0.7</version>
     </dependency>
 
 to make passphrases stored in ssh agent available to Sushi.
@@ -76,7 +76,7 @@ For WebdavNodes:
     <dependency>
       <groupId>org.apache.httpcomponents</groupId>
       <artifactId>httpcore</artifactId>
-      <version>4.2.2</version>
+      <version>4.3.2</version>
     </dependency>
 
 For SvnNodes (e.g. world.node("svn:https//host/my/path")):
@@ -84,5 +84,5 @@ For SvnNodes (e.g. world.node("svn:https//host/my/path")):
     <dependency>
       <groupId>org.tmatesoft.svnkit</groupId>
       <artifactId>svnkit</artifactId>
-      <version>1.7.10</version>
+      <version>1.8.5</version>
     </dependency>
