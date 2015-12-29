@@ -52,7 +52,10 @@ Mac OS
 >        Options +Indexes
 >        Require all granted   
 >     </Directory>
+> and point the lock file to directory `/var/webdav/`
 
+* `sudo mkdir -p /var/webdav` for lock file
+* `sudo chown -R _www:_www /var/webdav` 
 * `sudo mkdir -p /Library/WebServer/WebDAV` for data
 * `sudo chown -R _www:_www /Library/WebServer/WebDAV`
 * `sudo apachectl graceful`
