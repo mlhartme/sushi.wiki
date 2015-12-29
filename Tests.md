@@ -57,4 +57,8 @@ Mac OS
 * `sudo mkdir -p /Library/WebServer/WebDAV` for data
 * `sudo chown -R _www:_www /Library/WebServer/WebDAV`
 * `sudo apachectl graceful`
-* point your browser to `http://localhost/webdav`. If you get 'permission denied', you forgot Options +Indexes
+* point your browser to `http://localhost/webdav`. 
+* double shooting
+  * try "apachectl -S" to check the apache config
+  * open http://localhost:80 to check if apache starts
+  * if you get 'permission denied', you forgot Options +Indexes
