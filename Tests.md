@@ -50,15 +50,14 @@ Mac OS
 >     <Directory "/Library/WebServer/WebDAV">
 >        Dav On
 >        Options +Indexes
->        Order Allow,Deny   
->        Allow from all
+>        Require all granted   
 >     </Directory>
 
 * `sudo mkdir -p /Library/WebServer/WebDAV` for data
 * `sudo chown -R _www:_www /Library/WebServer/WebDAV`
 * `sudo apachectl graceful`
 * point your browser to `http://localhost/webdav`. 
-* double shooting
+* trouble shooting
   * try "apachectl -S" to check the apache config
   * open http://localhost:80 to check if apache starts
   * if you get 'permission denied', you forgot Options +Indexes
