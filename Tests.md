@@ -52,7 +52,8 @@ Mac OS
 >        Options +Indexes
 >        Require all granted   
 >     </Directory>
-> and point the lock file to directory `/var/webdav/`
+and change the lock file to 
+> DavLockDB "/var/webdav/DavLock"
 
 * `sudo mkdir -p /var/webdav` for lock file
 * `sudo chown -R _www:_www /var/webdav` 
