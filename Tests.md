@@ -36,10 +36,13 @@ Ubuntu 10.10 or later
 Mac OS
 ------
 
+(tested with El Capitan)
+
 * sudo apachectl start
 * /etc/apache2/httpd.conf: make sure the following lines are present
     * LoadModule dav_module
     * LoadModule dav_fs_module
+    * LoadModule dav_lock_module
     * Include /private/etc/apache2/extra/httpd-dav.conf
 
 * In /private/etc/apache2/extra/httpd-dav.conf add
@@ -51,9 +54,7 @@ Mac OS
 >        Allow from all
 >     </Directory>
 
-* `sudo mkdir -p /usr/var` for lock file
-* `sudo chown -R www:www /usr/var` 
 * `sudo mkdir -p /Library/WebServer/WebDAV` for data
-* `sudo chown -R www:www /Library/WebServer/WebDAV`
+* `sudo chown -R _www:_www /Library/WebServer/WebDAV`
 * `sudo apachectl graceful`
 * point your browser to `http://localhost/webdav`. If you get 'permission denied', you forgot Options +Indexes
